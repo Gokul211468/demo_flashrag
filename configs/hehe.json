@@ -1,0 +1,19 @@
+{
+  "pipeline_type": "iterative",
+  "retriever": {
+    "type": "dense",
+    "model_name": "sentence-transformers/all-MiniLM-L6-v2",
+    "top_k": 2
+  },
+  "generator": {
+    "type": "huggingface",
+    "model_name": "microsoft/DialoGPT-small",
+    "max_tokens": 40,
+    "temperature": 0.6
+  },
+  "output_path": "outputs/",
+  "save_results": true,
+  "run_evaluation": true,
+  "corpus_path": "data/sample_corpus.jsonl",
+  "queries_path": "data/sample_queries.jsonl"
+}

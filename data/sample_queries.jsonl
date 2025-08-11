@@ -1,0 +1,3 @@
+{"id": "q1", "question": "What is Python?", "golden_answers": ["Python is a high-level programming language known for its simplicity and readability."], "relevant_docs": ["1"]}
+{"id": "q2", "question": "How does machine learning work?", "golden_answers": ["Machine learning uses algorithms to learn patterns from data."], "relevant_docs": ["2"]}
+{"id": "q3", "question": "What is RAG?", "golden_answers": ["Retrieval-Augmented Generation combines information retrieval with text generation."], "relevant_docs": ["5"]}
